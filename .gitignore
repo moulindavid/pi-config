@@ -13,9 +13,17 @@ models-store.json
 
 # Dependencies / build outputs
 node_modules/
+**/node_modules/
+.venv/
+**/.venv/
 dist/
 build/
 coverage/
+
+# Python junk
+__pycache__/
+**/__pycache__/
+*.pyc
 
 # Logs
 *.log
