@@ -8,6 +8,7 @@ Personal Pi configuration package.
 
 - `bash-guard` — prompts before risky shell commands and blocks catastrophic commands in non-interactive mode.
 - `custom-header` — replaces the startup header with a compact Pi logo.
+- `pi-interactive-subagents` — spawn async subagents in tmux panes with `subagent`, `subagent_message`, and `/subagent`.
 - `prompt-snippets` — toggle reusable prompt rules with `/snippets` or `alt+s`.
 - `web-fetch` — fetch a URL and convert useful page/PDF content to Markdown.
 
@@ -46,6 +47,14 @@ YouTube transcript skill on CachyOS/Arch:
 
 ```bash
 sudo pacman -S yt-dlp ffmpeg
+```
+
+Interactive subagents require tmux and should be launched inside a tmux session:
+
+```bash
+sudo pacman -S tmux
+# then start Pi inside tmux
+tmux new -A -s pi 'pi'
 ```
 
 ## Reinstall on a new machine

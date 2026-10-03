@@ -21,3 +21,5 @@ echo
 echo "Optional next steps:"
 echo "  npm run setup:pdf      # enable the PDF skill helper scripts"
 echo "  sudo pacman -S yt-dlp ffmpeg  # enable the YouTube transcript skill on CachyOS/Arch"
+echo "  sudo pacman -S tmux            # required for interactive subagents"
+echo "  tmux new -A -s pi 'pi'         # run Pi inside tmux for subagents"

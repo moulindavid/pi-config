@@ -1,0 +1,3 @@
+[submodule "extensions/pi-interactive-subagents"]
+	path = extensions/pi-interactive-subagents
+	url = git@github.com:moulindavid/pi-interactive-subagents.git

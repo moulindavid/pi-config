@@ -8,6 +8,7 @@
     "extensions": [
       "extensions/bash-guard/index.ts",
       "extensions/custom-header.ts",
+      "extensions/pi-interactive-subagents/pi-extension/subagents/index.ts",
       "extensions/prompt-snippets/index.ts",
       "extensions/web-fetch/index.ts"
     ],
