@@ -17,6 +17,10 @@ Personal Pi configuration package.
 - `pdf-reader` — scripts and instructions for reading PDFs.
 - `youtube-transcript` — fetch YouTube captions via `yt-dlp`.
 
+### Themes
+
+- `damou` — custom dark cyan/blue/violet theme.
+
 ## Skipped from the reference config for now
 
 - `browser` + `web-debug` — useful, but heavier because it needs Playwright/Chromium.
@@ -34,6 +38,12 @@ pi install .
 ```
 
 Then restart Pi or run `/reload`.
+
+Select the theme with `/settings`, or run once with:
+
+```bash
+pi --use-theme damou
+```
 
 ## Optional setup
 
