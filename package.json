@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "keywords": ["pi-package"],
+  "keywords": [
+    "pi-package"
+  ],
   "pi": {
     "extensions": [
       "extensions/bash-guard/index.ts",
@@ -16,29 +18,43 @@
       "skills/pdf-reader",
       "skills/youtube-transcript"
     ],
-    "prompts": ["prompts/*.md"],
-    "themes": ["themes/*.json"]
+    "prompts": [
+      "prompts/*.md"
+    ],
+    "themes": [
+      "themes/*.json"
+    ]
   },
   "dependencies": {
-    "@mozilla/readability": "^0.5.0",
-    "linkedom": "^0.16.0",
-    "shell-quote": "^1.8.3",
-    "turndown": "^7.2.0",
-    "unpdf": "^1.4.0"
+    "@mozilla/readability": "^0.6.0",
+    "linkedom": "^0.18.15",
+    "shell-quote": "^1.12.0",
+    "turndown": "^7.2.5",
+    "unpdf": "^2.2.3"
   },
   "peerDependencies": {
-    "@earendil-works/pi-ai": "*",
     "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-ai": "*",
     "@earendil-works/pi-coding-agent": "*",
     "@earendil-works/pi-tui": "*",
     "typebox": "*"
   },
   "peerDependenciesMeta": {
-    "@earendil-works/pi-ai": { "optional": true },
-    "@earendil-works/pi-agent-core": { "optional": true },
-    "@earendil-works/pi-coding-agent": { "optional": true },
-    "@earendil-works/pi-tui": { "optional": true },
-    "typebox": { "optional": true }
+    "@earendil-works/pi-ai": {
+      "optional": true
+    },
+    "@earendil-works/pi-agent-core": {
+      "optional": true
+    },
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    },
+    "@earendil-works/pi-tui": {
+      "optional": true
+    },
+    "typebox": {
+      "optional": true
+    }
   },
   "scripts": {
     "setup:pdf": "python3 -m venv skills/pdf-reader/.venv && skills/pdf-reader/.venv/bin/pip install -r skills/pdf-reader/requirements.txt"
