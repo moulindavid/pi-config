@@ -10,6 +10,7 @@ Personal Pi configuration package.
 - `custom-header` — replaces the startup header with a compact Pi logo.
 - `pi-interactive-subagents` — spawn async subagents in tmux panes with `subagent`, `subagent_message`, and `/subagent`.
 - `prompt-snippets` — toggle reusable prompt rules with `/snippets` or `alt+s`.
+- [`voice-dictation`](extensions/voice-dictation/README.md) — dictate into the Pi editor with F9 or `/voice` using PipeWire and local Whisper.
 - `web-fetch` — fetch a URL and convert useful page/PDF content to Markdown.
 
 ### Skills
@@ -33,6 +34,7 @@ We can add any of these later.
 ## Install on this machine
 
 ```bash
+git submodule update --init --recursive
 npm install
 pi install .
 ```
@@ -70,10 +72,14 @@ tmux new -A -s pi 'pi'
 ## Reinstall on a new machine
 
 ```bash
-git clone git@github.com:YOUR_USERNAME/pi-config.git ~/pi-config
+git clone --recurse-submodules git@github.com:YOUR_USERNAME/pi-config.git ~/pi-config
 cd ~/pi-config
 npm install
 pi install .
 # optional
 npm run setup:pdf
 ```
+
+## Updating voice dictation
+
+`extensions/voice-dictation` is a Git submodule with its own history. To make changes, commit and push them in the extension repo first. Then stage `extensions/voice-dictation` in `pi-config` and commit the updated submodule pointer. Push the parent only after the referenced extension commit is available on its remote.

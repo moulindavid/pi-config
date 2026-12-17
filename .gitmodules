@@ -1,3 +1,6 @@
 [submodule "extensions/pi-interactive-subagents"]
 	path = extensions/pi-interactive-subagents
 	url = git@github.com:moulindavid/pi-interactive-subagents.git
+[submodule "extensions/voice-dictation"]
+	path = extensions/voice-dictation
+	url = git@github.com:moulindavid/pi-voice-dictation.git
