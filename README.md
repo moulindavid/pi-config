@@ -10,7 +10,7 @@ Personal Pi configuration package.
 - `custom-header` — replaces the startup header with a compact Pi logo.
 - `pi-interactive-subagents` — spawn async subagents in tmux panes with `subagent`, `subagent_message`, and `/subagent`.
 - `prompt-snippets` — toggle reusable prompt rules with `/snippets` or `alt+s`.
-- [`voice-dictation`](extensions/voice-dictation/README.md) — dictate into the Pi editor with F9 or `/voice` using PipeWire and local Whisper.
+- [`voice-dictation`](extensions/voice-dictation/README.md) — tap Space in an empty Pi editor to dictate using PipeWire and local Whisper.
 - `web-fetch` — fetch a URL and convert useful page/PDF content to Markdown.
 
 ### Skills
